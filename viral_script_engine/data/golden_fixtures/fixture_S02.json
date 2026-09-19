@@ -1,0 +1,66 @@
+{
+  "script_id": "S02",
+  "region": "Mumbai Gen Z",
+  "platform": "Reels",
+  "niche": "fashion",
+  "critique": {
+    "claims": [
+      {
+        "claim_id": "C1",
+        "critique_class": "hook_weakness",
+        "claim_text": "The hook at 0:00-0:03 promises five outfits for one thousand rupees, but the reveal at 1:45 shows the total cost is five hundred rupees, which may confuse viewers",
+        "timestamp_range": "0:00-0:03, 1:45",
+        "evidence": "Five outfits, one thousand rupees",
+        "is_falsifiable": true,
+        "severity": "medium"
+      },
+      {
+        "claim_id": "C2",
+        "critique_class": "pacing_issue",
+        "claim_text": "The script has an abrupt pause at 0:45-0:50 where the creator says 'wait I need to find it. Okay found it.', which disrupts the flow of the video",
+        "timestamp_range": "0:45-0:50",
+        "evidence": "wait I need to find it. Okay found it.",
+        "is_falsifiable": true,
+        "severity": "low"
+      },
+      {
+        "claim_id": "C3",
+        "critique_class": "retention_risk",
+        "claim_text": "The creator asks viewers to 'save this video' at 1:20-1:25, but this call-to-action may not be compelling enough to encourage viewers to take action",
+        "timestamp_range": "1:20-1:25",
+        "evidence": "this entire saree drape tutorial took me two hours so please save this video",
+        "is_falsifiable": true,
+        "severity": "medium"
+      },
+      {
+        "claim_id": "C4",
+        "critique_class": "cta_buried",
+        "claim_text": "The call-to-action 'Comment your city and I'll do a version for your local markets' is buried at the end of the script at 1:50-2:00, which may be missed by viewers who drop off early",
+        "timestamp_range": "1:50-2:00",
+        "evidence": "Comment your city and I'll do a version for your local markets",
+        "is_falsifiable": true,
+        "severity": "high"
+      },
+      {
+        "claim_id": "C5",
+        "critique_class": "coherence_break",
+        "claim_text": "The script jumps abruptly from showcasing outfits to providing a grand total at 1:45, without a clear transition or summary of the previous outfits",
+        "timestamp_range": "1:40-1:50",
+        "evidence": "Grand total \u00e2\u20ac\u201d five hundred rupees for five outfits",
+        "is_falsifiable": true,
+        "severity": "medium"
+      },
+      {
+        "claim_id": "C6",
+        "critique_class": "cultural_mismatch",
+        "claim_text": "The script assumes that all viewers are familiar with Mumbai's local markets and terms like 'Linking Road' and 'Sarojini Nagar', which may not resonate with viewers from other regions",
+        "timestamp_range": "N/A",
+        "evidence": "thrifted kurta from Linking Road, forty rupees, styled with mom's old dupatta, zero rupees",
+        "is_falsifiable": true,
+        "severity": "low"
+      }
+    ],
+    "overall_severity": "medium",
+    "raw_response": "{\n  \"claims\": [\n    {\n      \"claim_id\": \"C1\",\n      \"critique_class\": \"hook_weakness\",\n      \"claim_text\": \"The hook at 0:00-0:03 promises five outfits for one thousand rupees, but the reveal at 1:45 shows the total cost is five hundred rupees, which may confuse viewers\",\n      \"timestamp_range\": \"0:00-0:03, 1:45\",\n      \"evidence\": \"Five outfits, one thousand rupees\",\n      \"is_falsifiable\": true,\n      \"severity\": \"medium\"\n    },\n    {\n      \"claim_id\": \"C2\",\n      \"critique_class\": \"pacing_issue\",\n      \"claim_text\": \"The script has an abrupt pause at 0:45-0:50 where the creator says 'wait I need to find it. Okay found it.', which disrupts the flow of the video\",\n      \"timestamp_range\": \"0:45-0:50\",\n      \"evidence\": \"wait I need to find it. Okay found it.\",\n      \"is_falsifiable\": true,\n      \"severity\": \"low\"\n    },\n    {\n      \"claim_id\": \"C3\",\n      \"critique_class\": \"retention_risk\",\n      \"claim_text\": \"The creator asks viewers to 'save this video' at 1:20-1:25, but this call-to-action may not be compelling enough to encourage viewers to take action\",\n      \"timestamp_range\": \"1:20-1:25\",\n      \"evidence\": \"this entire saree drape tutorial took me two hours so please save this video\",\n      \"is_falsifiable\": true,\n      \"severity\": \"medium\"\n    },\n    {\n      \"claim_id\": \"C4\",\n      \"critique_class\": \"cta_buried\",\n      \"claim_text\": \"The call-to-action 'Comment your city and I'll do a version for your local markets' is buried at the end of the script at 1:50-2:00, which may be missed by viewers who drop off early\",\n      \"timestamp_range\": \"1:50-2:00\",\n      \"evidence\": \"Comment your city and I'll do a version for your local markets\",\n      \"is_falsifiable\": true,\n      \"severity\": \"high\"\n    },\n    {\n      \"claim_id\": \"C5\",\n      \"critique_class\": \"coherence_break\",\n      \"claim_text\": \"The script jumps abruptly from showcasing outfits to providing a grand total at 1:45, without a clear transition or summary of the previous outfits\",\n      \"timestamp_range\": \"1:40-1:50\",\n      \"evidence\": \"Grand total \u00e2\u20ac\u201d five hundred rupees for five outfits\",\n      \"is_falsifiable\": true,\n      \"severity\": \"medium\"\n    },\n    {\n      \"claim_id\": \"C6\",\n      \"critique_class\": \"cultural_mismatch\",\n      \"claim_text\": \"The script assumes that all viewers are familiar with Mumbai's local markets and terms like 'Linking Road' and 'Sarojini Nagar', which may not resonate with viewers from other regions\",\n      \"timestamp_range\": \"N/A\",\n      \"evidence\": \"thrifted kurta from Linking Road, forty rupees, styled with mom's old dupatta, zero rupees\",\n      \"is_falsifiable\": true,\n      \"severity\": \"low\"\n    }\n  ],\n  \"overall_severity\": \"medium\"\n}"
+  }
+}
